@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="./LICENSE"><img src="https://img.shields.io/badge/license-CC%20BY%204.0-blue.svg" alt="License: CC BY 4.0"></a>
+  <a href="./LICENSE"><img src="https://img.shields.io/badge/license-Apache%202.0-blue.svg" alt="License: Apache 2.0"></a>
   <a href="https://claude.com/claude-code"><img src="https://img.shields.io/badge/platform-Claude%20Code-blue" alt="Platform: Claude Code"></a>
 </p>
 
@@ -74,7 +74,7 @@ human-readable-ai/
 ├── CLAUDE.md       # 运行时技能文件（97 行），注入到 Claude Code
 ├── RESEARCH.md     # 完整研究归档（226 行），六个维度的发现与参考文献
 ├── README.md       # 本文件
-└── LICENSE         # CC BY 4.0
+└── LICENSE         # Apache 2.0
 ```
 
 ## 适用范围
@@ -94,10 +94,12 @@ human-readable-ai/
 2. 提出新规则时附上研究依据或实证来源
 3. 保持 CLAUDE.md 在 120 行以内（控制 token 开销）
 
-## 许可
+## License
 
-本作品采用 [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) 许可。
+Licensed under the Apache License, Version 2.0.
 
-这意味着你可以自由地分享和改编本作品，包括用于商业目的，但必须注明原作者署名。
+Copyright (c) 2025 Human-Readable AI contributors.
 
-选择 CC BY 而非代码导向的 MIT/Apache 协议，因为这是一个知识/文档型项目——格式规范和研究归档的核心价值在于其内容本身，而非可执行代码。
+You may obtain a copy of the License at <http://www.apache.org/licenses/LICENSE-2.0>.
+
+Unless required by applicable law or agreed to in writing, this work is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations.
